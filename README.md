@@ -8,18 +8,18 @@ Solutions
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 81 | 81 |
-| Medium | 50 | 50 |
+| Medium | 51 | 51 |
 | Hard | 1 | 1 |
-| **Total** | **132** | **132** |
+| **Total** | **133** | **133** |
 
-132 problem(s), 132 solution file(s) in this repository.
+133 problem(s), 133 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2027-01-01).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 125 |
+| Python3 | 126 |
 | Python | 7 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -114,7 +114,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (50)</summary>
+<details><summary><b>Medium</b> (51)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -154,6 +154,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python3 | [folder](Medium/0443-string-compression/) |
 | 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Python3 | [folder](Medium/0450-delete-node-in-a-bst/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python3 | [folder](Medium/0451-sort-characters-by-frequency/) |
+| 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Python3 | [folder](Medium/0503-next-greater-element-ii/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Python3 | [folder](Medium/0763-partition-labels/) |
 | 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python3 | [folder](Medium/0802-find-eventual-safe-states/) |

@@ -1,0 +1,13 @@
+class Solution:
+    def findSmallestSetOfVertices(self, n: int, edges: list[list[int]]) -> list[int]:
+        ans = []
+        indegree = [0] * n  # Fixed 'o' to '0'
+        
+        for u, v in edges:
+            indegree[v] += 1
+            
+        for i in range(len(indegree)):
+            if indegree[i] == 0:
+                ans.append(i)
+                
+        return ans

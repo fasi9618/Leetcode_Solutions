@@ -13,3 +13,8 @@
 ## Topics
 
 - Math
+
+##Approach
+
+Core idea take two pointers l and r at 0 and n-1 position 
+and move inward

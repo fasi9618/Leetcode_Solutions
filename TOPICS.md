@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (47)
+## Array (48)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -30,6 +30,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #455 [Assign Cookies](Easy/0455-assign-cookies/) - Easy
 - #485 [Max Consecutive Ones](Easy/0485-max-consecutive-ones/) - Easy
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
 - #561 [Array Partition](Easy/0561-array-partition/) - Easy
 - #605 [Can Place Flowers](Easy/0605-can-place-flowers/) - Easy
 - #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
@@ -250,6 +251,24 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #976 [Largest Perimeter Triangle](Easy/0976-largest-perimeter-triangle/) - Easy
 - #1005 [Maximize Sum Of Array After K Negations](Easy/1005-maximize-sum-of-array-after-k-negations/) - Easy
 
+## Stack (15)
+
+- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
+- #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
+- #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
+- #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
+- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
+- #394 [Decode String](Medium/0394-decode-string/) - Medium
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
+- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
+- #1047 [Remove All Adjacent Duplicates In String](Easy/1047-remove-all-adjacent-duplicates-in-string/) - Easy
+
 ## Breadth-First Search (14)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -283,23 +302,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #2269 [Find the K-Beauty of a Number](Easy/2269-find-the-k-beauty-of-a-number/) - Easy
 - #2379 [Minimum Recolors to Get K Consecutive Black Blocks](Easy/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) - Easy
-
-## Stack (14)
-
-- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
-- #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
-- #155 [Min Stack](Medium/0155-min-stack/) - Medium
-- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
-- #232 [Implement Queue using Stacks](Easy/0232-implement-queue-using-stacks/) - Easy
-- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
-- #394 [Decode String](Medium/0394-decode-string/) - Medium
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #1021 [Remove Outermost Parentheses](Easy/1021-remove-outermost-parentheses/) - Easy
-- #1047 [Remove All Adjacent Duplicates In String](Easy/1047-remove-all-adjacent-duplicates-in-string/) - Easy
 
 ## Linked List (12)
 
@@ -486,6 +488,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
+## Monotonic Stack (2)
+
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #503 [Next Greater Element II](Medium/0503-next-greater-element-ii/) - Medium
+
 ## Quickselect (2)
 
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
@@ -514,10 +521,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Manacher (1)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-
-## Monotonic Stack (1)
-
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 
 ## Newton's Method (1)
 

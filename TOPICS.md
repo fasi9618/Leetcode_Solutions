@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (48)
+## Array (49)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -10,6 +10,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #26 [Remove Duplicates from Sorted Array](Easy/0026-remove-duplicates-from-sorted-array/) - Easy
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
 - #33 [Search in Rotated Sorted Array](Medium/0033-search-in-rotated-sorted-array/) - Medium
+- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -85,10 +86,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## Math (26)
+## Math (27)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #9 [Palindrome Number](Easy/0009-palindrome-number/) - Easy
+- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
 - #62 [Unique Paths](Medium/0062-unique-paths/) - Medium
 - #69 [Sqrt(x)](Easy/0069-sqrtx/) - Easy
 - #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
@@ -435,6 +437,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #342 [Power of Four](Easy/0342-power-of-four/) - Easy
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 
+## Matrix (3)
+
+- #48 [Rotate Image](Medium/0048-rotate-image/) - Medium
+- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Memoization (3)
 
 - #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
@@ -482,11 +490,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
-
-## Matrix (2)
-
-- #1672 [Richest Customer Wealth](Easy/1672-richest-customer-wealth/) - Easy
-- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Monotonic Stack (2)
 

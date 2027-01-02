@@ -8,18 +8,18 @@ Solutions
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 81 | 81 |
-| Medium | 51 | 51 |
+| Medium | 52 | 52 |
 | Hard | 1 | 1 |
-| **Total** | **133** | **133** |
+| **Total** | **134** | **134** |
 
-133 problem(s), 133 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2027-01-01).
+134 problem(s), 134 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2027-01-02).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 126 |
+| Python3 | 127 |
 | Python | 7 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
@@ -114,7 +114,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (51)</summary>
+<details><summary><b>Medium</b> (52)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -126,6 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Python3 | [folder](Medium/0019-remove-nth-node-from-end-of-list/) |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Python3 | [folder](Medium/0024-swap-nodes-in-pairs/) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Python3 | [folder](Medium/0033-search-in-rotated-sorted-array/) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Python3 | [folder](Medium/0048-rotate-image/) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Python3 | [folder](Medium/0049-group-anagrams/) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python3 | [folder](Medium/0053-maximum-subarray/) |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Python3 | [folder](Medium/0062-unique-paths/) |
